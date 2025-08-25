@@ -2,18 +2,6 @@
   "name": "nia-cruz----latina-cutie-site",
   "version": "1.0.0",
   "description": "Site para Nia Cruz 🖤 Latina Cutie",
-  "scripts": {
-    "build": "hugo --gc --minify",
-    "dev": "hugo server -D --bind 0.0.0.0",
-    "start": "hugo server -D",
-    "clean": "rm -rf public"
-  },
-  "devDependencies": {
-    "hugo-bin": "^0.121.2"
-  },
   "author": "Nia Cruz 🖤 Latina Cutie",
-  "license": "MIT",
-  "engines": {
-    "node": ">=16.0.0"
-  }
+  "license": "MIT"
 }

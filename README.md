@@ -4,7 +4,7 @@ Esta é uma página OnlyFans personalizada gerada automaticamente.
 
 ## Configurações Atuais:
 - Modelo: Nia Cruz 🖤 Latina Cutie (@niacruzxo)
-- Preço do Pack: R$ 19,97
+- Preço do Pack: R$ 19,99
 - Total de Imagens: 740
 - Total de Vídeos: 809
 - Tipo de Projeto: hugo
@@ -14,4 +14,4 @@ Esta é uma página OnlyFans personalizada gerada automaticamente.
 2. A página está totalmente funcional
 3. Edite conforme necessário
 
-Gerado em: 24/08/2025, 21:37:15
+Gerado em: 24/08/2025, 21:49:53
